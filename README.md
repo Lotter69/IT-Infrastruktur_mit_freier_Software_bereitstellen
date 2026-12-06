@@ -24,9 +24,13 @@ Laborübungen zum Aufbau und sicheren Betrieb von IT-Diensten auf Linux-Servern 
 
 ## Entstehung und Kennzeichnung
 
+<a href="https://0rwx.com"><img src="images/0rwx_AI-W.svg" width="48px" alt="0rwx AI:W – KI-Kollaboration"></a>
+
 Konzeption, fachliche Anforderungen und Verantwortung für alle Inhalte liegen bei **Michael Lotter** und **Florian Reichl**.
 
 Die Ausarbeitung erfolgte **mit KI-Unterstützung** durch Claude Opus 5.5 (Anthropic): Textentwürfe der Übungen, Recherchen im Netz und Vorschläge zu Aufbau und Gestaltung. Die Autoren haben die Inhalte vorgegeben, die Entscheidungen getroffen und die Ergebnisse geprüft.
+
+Nach dem [0rwx-Framework](https://0rwx.com), das den KI-Anteil an einer Arbeit in Anlehnung an die Unix-Dateirechte in vier Stufen beschreibt (0 – R – W – X), tragen alle Labs die Stufe **AI:W („AI collaboration“)**: Die KI hat mitgelesen und mitgeschrieben, die Autoren haben jedes Ergebnis nachvollzogen, geprüft und korrigiert. Die Stufe sagt nichts über den Teststatus aus – dieser wird gesondert ausgewiesen.
 
 Jedes Lab weist im Abschnitt „Autoren und Urheberrecht" seinen Status aus:
 
@@ -38,6 +42,8 @@ Rückmeldungen zu Fehlern sind willkommen.
 ## Lizenz
 
 Siehe [LICENSE](LICENSE).
+
+Das 0rwx-Logo (`images/0rwx_AI-W.svg`) stammt von [0rwx.com](https://0rwx.com), Namtao Productions, und ist gemeinfrei (CC0).
 
 ![line](images/banner.png)
 <p align="center">

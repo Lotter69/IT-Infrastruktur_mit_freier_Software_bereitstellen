@@ -301,8 +301,10 @@ rm -rf /srv/backups
 
 ## Autoren und Urheberrecht
 
+<a href="https://0rwx.com"><img src="images/0rwx_AI-W.svg" width="48px" alt="0rwx AI:W – KI-Kollaboration"></a>
+
 - Konzeption, fachliche Anforderungen und Verantwortung: Michael Lotter, Florian Reichl
-- Ausarbeitung mit KI-Unterstützung: Claude Opus 5.5 (Anthropic) – Textentwürfe, Recherche, Gestaltungsvorschläge
+- Ausarbeitung mit KI-Unterstützung: Claude Opus 5.5 (Anthropic) – Textentwürfe, Recherche, Gestaltungsvorschläge; Kennzeichnung nach [0rwx](https://0rwx.com): **AI:W** („AI collaboration“)
 - Status: inhaltlich geprüft und praktisch erprobt
 - Datum: 07/2026
 - Version: v1.0
