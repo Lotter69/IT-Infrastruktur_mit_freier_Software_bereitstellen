@@ -705,5 +705,5 @@ apt remove -y mosquitto-clients
 ![line](images/banner.png)
 <p align="center">
 <a href="Lab_08.md"><img src="images/previous.png" width="150px"></a>
-<a href="README.md"><img src="images/next.png" width="150px"></a>
+<a href="Lab_09_Ausbau.md"><img src="images/next.png" width="150px"></a>
 </p>

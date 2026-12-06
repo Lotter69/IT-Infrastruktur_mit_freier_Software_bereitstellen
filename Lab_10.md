@@ -717,5 +717,5 @@ Arbeiten Sie von **wechselnden Standorten**, ändert sich diese öffentliche Que
 
 ![line](images/banner.png)
 <p align="center">
-<a href="Lab_09.md"><img src="images/previous.png" width="150px"></a>
+<a href="Lab_09_Ausbau.md"><img src="images/previous.png" width="150px"></a>
 </p>
