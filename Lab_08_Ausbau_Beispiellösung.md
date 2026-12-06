@@ -135,7 +135,9 @@ docker exec iot-backup cat /var/log/cron.log    # Ausgabe/Fehler von cron selbst
 
 ## Autoren und Urheberrecht
 
-- Erstellt von: Michael Lotter, Florian Reichl
+- Konzeption, fachliche Anforderungen und Verantwortung: Michael Lotter, Florian Reichl
+- Ausarbeitung mit KI-Unterstützung: Claude Opus 5.5 (Anthropic) – Textentwürfe, Recherche, Gestaltungsvorschläge
+- Status: inhaltlich geprüft und praktisch erprobt
 - Datum: 07/2026
 - Version: v1.0
 

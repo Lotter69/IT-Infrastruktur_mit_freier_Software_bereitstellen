@@ -230,3 +230,12 @@ Debug nur kurz und gezielt einschalten – auf produktiven Geräten kann es das 
 6. **`write memory`** nach jeder Router-Änderung.
 7. **Bei NAT zwei Adressen** – Interface-IP vs. Adresse nach NAT; letztere gehört in die Firewall.
 8. **Docker-Ports umgehen ufw** – Zugang über die Cloud-Firewall oder `DOCKER-USER` einschränken.
+
+---
+
+## Autoren und Urheberrecht
+
+- Konzeption, fachliche Anforderungen und Verantwortung: Michael Lotter, Florian Reichl
+- Ausarbeitung mit KI-Unterstützung: Claude Opus 5.5 (Anthropic) – Textentwürfe, Recherche, Gestaltungsvorschläge
+- Status: inhaltlich geprüft und praktisch erprobt
+- Datum: 10/2026

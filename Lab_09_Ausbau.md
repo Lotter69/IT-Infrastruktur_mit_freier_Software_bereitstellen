@@ -2,6 +2,8 @@
 
 ![line](images/banner.png)
 
+> **Status: Entwurf** – Diese Übung ist noch nicht praktisch erprobt. Rückmeldungen zu Fehlern sind willkommen.
+
 > **🧪 Entwurfsstand – Hinweis für die Referenten:** Stellen, die mit **🧪 Testpunkt** markiert sind, beruhen auf der Dokumentation und müssen vor der Freigabe auf einem Testserver durchgespielt werden (Menübezeichnungen, Dateirechte, Proxy-IP). Diese Kästen vor der Veröffentlichung entfernen.
 
 ## Berufliche Aufgabenstellung
@@ -735,7 +737,9 @@ systemctl reload nginx
 
 ## Autoren und Urheberrecht
 
-- Erstellt von: Michael Lotter, Florian Reichl
+- Konzeption, fachliche Anforderungen und Verantwortung: Michael Lotter, Florian Reichl
+- Ausarbeitung mit KI-Unterstützung: Claude Opus 5.5 (Anthropic) – Textentwürfe, Recherche, Gestaltungsvorschläge
+- Status: Entwurf – noch nicht praktisch erprobt
 - Datum: 12/2026
 - Version: v0.9 (Entwurf)
 
